@@ -105,7 +105,7 @@ Word lookup and spelling correction suggestions. My contribution: full applicati
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-74617E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diyam-almaneea-a08772439/)
-[![Stardust CV](https://img.shields.io/badge/STARDUST_CV-8E7A98?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ywnu/Stardust-CV)
+[![Stardust CV](https://img.shields.io/badge/STARDUST_CV-8E7A98?style=for-the-badge&logo=github&logoColor=white)](https://ywnu.github.io/Stardust-CV/)
 
 **✧ More projects, more experiments, more things to learn ✧**
 
